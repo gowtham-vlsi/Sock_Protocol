@@ -1,0 +1,9 @@
+torch
+open_clip_torch
+timm
+rembg
+onnxruntime
+opencv-python
+pillow
+numpy
+firebase-admin

@@ -1,0 +1,11 @@
+# Security — NEVER push this to GitHub
+serviceAccountKey.json
+
+# VS Code & local captures
+.vscode/
+live_scan.jpg
+test_photo.jpg
+
+# Python cache
+__pycache__/
+*.pyc
